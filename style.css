@@ -1,0 +1,352 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0f0f0f;
+}
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;  /* Hides horizontal scroll */
+}
+
+.nav-bar {
+    height: 56px;
+    background-color: #0f0f0f;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 0 16px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+/* LEFT SECTION */
+.left-section {
+    display: flex;
+    align-items: center;
+    gap: 25px;  /* This creates space between menu and logo */
+}
+
+/* Dropdown container */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+/* Burger button styling */
+.dropbtn {
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+}
+
+.dropbtn:hover {
+    background-color: #272727;
+}
+
+.dropbtn i {
+    font-size: 20px;
+    color: white;
+}
+
+/* Dropdown menu (hidden by default) */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 45px;
+    left: -10px;
+    background-color: #282828;
+    min-width: 240px;
+    max-width: 300px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    padding: 8px 0;
+}
+
+/* Show dropdown on hover */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* Dropdown sections */
+.dropdown-section {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Dropdown links */
+.dropdown-content a {
+    color: white;
+    padding: 10px 24px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+.dropdown-content a i {
+    width: 24px;
+    font-size: 18px;
+    color: #aaa;
+}
+
+/* Hover effect on links */
+.dropdown-content a:hover {
+    background-color: #3f3f3f;
+}
+
+/* Divider between sections */
+.dropdown-divider {
+    height: 1px;
+    background-color: #3f3f3f;
+    margin: 8px 0;
+}
+
+/* Optional: Animation for smoother appearance */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+    animation: fadeIn 0.2s ease;
+} 
+
+.youtube-img {
+    width: 90px;
+    height: auto;
+    object-fit: contain;
+    cursor: pointer;
+}
+
+/* MIDDLE SECTION */
+.middle-section {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex: 0 1 640px;
+    max-width: 640px;
+    min-width: 200px;
+}
+
+.youtube-search {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    height: 40px;
+}
+
+.search-bar {
+    height: 40px;
+    font-size: 16px;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    width: 100%;
+    padding: 0 16px;
+    background-color: #121212;
+    border: 1px solid #303030;
+    color: white;
+    outline: none;
+}
+
+.search-icon {
+    height: 40px;
+    width: 64px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    background-color: #222222;
+    border: 1px solid #303030;
+    border-left: none;
+    cursor: pointer;
+}
+
+.search-icon i {
+    font-size: 18px;
+}
+
+.microphone {
+    width: 40px;
+    height: 40px;
+    background-color: #272727;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.microphone i {
+    font-size: 18px;
+}
+
+/* RIGHT SECTION */
+.right-section {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.create-bar {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 8px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.create-bar:hover {
+    background-color: #272727;
+}
+
+.create-bar i {
+    font-size: 20px;
+}
+
+.notification, .profile-picture {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.notification:hover {
+    background-color: #272727;
+}
+
+.notification i {
+    font-size: 22px;
+}
+
+.profile-picture {
+    background-color: #7a4b9e;
+}
+
+.profile-picture i {
+    font-size: 20px;
+}
+
+
+.rec-list{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+    color: white;
+    gap:2px;
+    margin-top: 10px;
+    
+}
+.all{
+    color: black;
+    background-color: white;
+    min-width: 60px;  /* Minimum width */
+    width: auto;      /* Let it grow as needed */
+    padding: 8px 12px;
+    font-size: 20px;
+
+    border: 1px solid #303030;
+    border-radius: 26%;
+    text-align: center;
+}
+.a1, .a2, .a3, .a4, .a5, .a6, .a7, .a8 {
+    color: white;
+    background-color: #121212;
+    min-width: 60px;  /* Minimum width */
+    width: auto;      /* Let it grow as needed */
+    padding: 8px 12px;
+    font-size: 20px;
+    border: 1px solid #303030;
+    border-radius: 26%;
+    text-align: center;
+}
+.video-box {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);  /* Exactly 3 columns */
+    gap: 20px;
+    padding: 20px;
+}
+
+.box1 {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.thumnail {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16/9;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+
+
+
+
+
+.bx {
+    display: flex;
+    color: white;
+    gap: 10px;
+}
+
+.bx i {
+    font-size: 30px;
+    flex-shrink: 0;
+}
+
+.title-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.video-title {
+    font-size: 20px;
+    margin: 0;
+    color: white;
+}
+
+.channel-name {
+    font-size: 14px;
+    margin: 0;
+    color: #aaa; /* Optional: lighter color */
+}
