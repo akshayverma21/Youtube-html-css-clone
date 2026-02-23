@@ -32,20 +32,20 @@ html, body {
     width: 100%;
 }
 
-/* LEFT SECTION */
+
 .left-section {
     display: flex;
     align-items: center;
-    gap: 25px;  /* This creates space between menu and logo */
+    gap: 25px;  
 }
 
-/* Dropdown container */
+
 .dropdown {
     position: relative;
     display: inline-block;
 }
 
-/* Burger button styling */
+
 .dropbtn {
     background: none;
     border: none;
@@ -69,7 +69,7 @@ html, body {
     color: white;
 }
 
-/* Dropdown menu (hidden by default) */
+
 .dropdown-content {
     display: none;
     position: absolute;
@@ -84,12 +84,12 @@ html, body {
     padding: 8px 0;
 }
 
-/* Show dropdown on hover */
+
 .dropdown:hover .dropdown-content {
     display: block;
 }
 
-/* Dropdown sections */
+
 .dropdown-section {
     display: flex;
     flex-direction: column;
@@ -125,7 +125,7 @@ html, body {
     margin: 8px 0;
 }
 
-/* Optional: Animation for smoother appearance */
+
 @keyframes fadeIn {
     from {
         opacity: 0;
@@ -149,7 +149,7 @@ html, body {
     cursor: pointer;
 }
 
-/* MIDDLE SECTION */
+
 .middle-section {
     display: flex;
     align-items: center;
@@ -277,8 +277,8 @@ html, body {
 .all{
     color: black;
     background-color: white;
-    min-width: 60px;  /* Minimum width */
-    width: auto;      /* Let it grow as needed */
+    min-width: 60px;  
+    width: auto;      
     padding: 8px 12px;
     font-size: 20px;
 
@@ -289,8 +289,8 @@ html, body {
 .a1, .a2, .a3, .a4, .a5, .a6, .a7, .a8 {
     color: white;
     background-color: #121212;
-    min-width: 60px;  /* Minimum width */
-    width: auto;      /* Let it grow as needed */
+    min-width: 60px;  
+    width: auto;      
     padding: 8px 12px;
     font-size: 20px;
     border: 1px solid #303030;
@@ -299,7 +299,7 @@ html, body {
 }
 .video-box {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);  /* Exactly 3 columns */
+    grid-template-columns: repeat(3, 1fr);  
     gap: 20px;
     padding: 20px;
 }
@@ -348,5 +348,5 @@ html, body {
 .channel-name {
     font-size: 14px;
     margin: 0;
-    color: #aaa; /* Optional: lighter color */
+    color: #aaa; 
 }
